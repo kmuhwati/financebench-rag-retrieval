@@ -111,3 +111,7 @@ reports/         figures/, tables/, RESULTS.md, metrics.json
 - Islam, P. et al. (2023). *FinanceBench: A New Benchmark for Financial Question Answering.* arXiv:2311.11944. Data: [patronus-ai/financebench](https://github.com/patronus-ai/financebench) (CC-BY-NC-4.0).
 - Cormack, G., Clarke, C. & Buettcher, S. (2009). *Reciprocal rank fusion outperforms Condorcet and individual rank learning methods.* SIGIR.
 - Burges, C. (2010). *From RankNet to LambdaRank to LambdaMART: An overview.* Microsoft Research.
+
+## Author
+
+Built by [Kumbirai Muhwati](https://kmuhwati.github.io/). More projects, including two with live demos, are on the portfolio.
